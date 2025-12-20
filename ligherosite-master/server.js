@@ -8,7 +8,7 @@ const bodyParser = require("body-parser");
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static("public"));
 
-// const mongoURI = process.env.MONGO_URI; 
+const mongoURI = process.env.MONGO_URI; 
 mongoose.connect(mongoURI, { useNewUrlParser: true }, { useUnifiedTopology: true })
 // We remove the hardcoded string so your password isn't exposed on GitHub
 
